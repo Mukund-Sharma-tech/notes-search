@@ -1,0 +1,3 @@
+Python is used for data science.
+SQL is used to query databases.
+Statistics helps us understand data.
