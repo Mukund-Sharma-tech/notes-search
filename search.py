@@ -1,4 +1,4 @@
-keyword = input("Search for: ").lower()
+keyword = input("Search for: ").strip().lower()
 found = False
 
 with open("notes.txt", encoding="utf-8") as file:
