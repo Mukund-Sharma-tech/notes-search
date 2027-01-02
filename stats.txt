@@ -1,0 +1,2 @@
+The mean is the average of the data.
+The median is the middle value.
